@@ -1,0 +1,6 @@
+Eu inventei esse tipo de estrutura para o PHP, porém, pelo menos na minha cabeça, está correto.
+Possivelmente, as páginas que estão em .html que aparece como um dado puxado do banco de dados, serão trocados de html
+para .php
+
+Mais para frente, estudaremos um pouco melhor sobre Laravel para poder travalhar melhor para a utlização do php sem XAMPP
+;)
